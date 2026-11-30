@@ -1,14 +1,14 @@
 # Manual
 ## Summary
- - [Introuction](#introduction)
- - [Power supply and consumption](#power-supply-and-consumption])
- - [Initial setup to allow boot from USB pendrive](#Initial-setup-to-allow-boot-from-USB-pendrive)
- - [HERMES USB installer preparation](#HERMES-USB-installer-preparation)
- - [HERMES instalation](#HERMES-installation)
+ - [Introduction](#introduction)
+ - [Power supply and consumption](#power-supply-and-consumption)
+ - [Initial setup to allow boot from USB pendrive](#initial-setup-to-allow-boot-from-usb-pendrive)
+ - [HERMES USB installer preparation](#hermes-usb-installer-preparation)
+ - [HERMES installation](#hermes-installation)
  - [WiFi Setup](#wifi-setup)
- - [Radio Frequency (RF) connections assembly](#Radio-Frequency-(RF)-connections-assembly)
+ - [Radio Frequency (RF) connections assembly](#radio-frequency-rf-connections-assembly)
  - [RF test](#rf-test)
- - [E-mail setup and test](#e-mail-setuo-and-test)
+ - [E-mail setup and test](#e-mail-setup-and-test)
 
 ## Introduction
 
@@ -79,7 +79,7 @@ A USB pendrive of at least 8 GB is needed. A computer is needed to prepare the U
 
 The installer should be downloaded from: https://aco-connexion.org/downloads/installer-image-v3.img.zip
 
-After the download is finished, the file should be "unzipped", as shown in Figures 8, 9 and 10. The extracted file should have the name: "installer-image.img".
+After the download is finished, the file should be "unzipped", as shown in Figures 9, 10 and 11. The extracted file should have the name: "installer-image.img".
 
 |![Font](./pictures/figure9.jpg)|
 |:---------------------------------------------------------------------------------------------:|
@@ -93,7 +93,7 @@ After the download is finished, the file should be "unzipped", as shown in Figur
 |:---------------------------------------------------------------------------------------------:|
 |Figure 11: Installer file after unzip
 
-Then, for copying the installer to the USB pendrive, use the following software (or other raw image writer or flasher), called Etcher (supported on Windows, MacOS and Linux), available in https://etcher.balena.io/. The download is available on this website, as shown in Figure 11 (eg: for Windows choose the first option). If the link is blocked, use https://etcher.fr.uptodown.com/windows/telecharger 
+Then, for copying the installer to the USB pendrive, use the following software (or other raw image writer or flasher), called Etcher (supported on Windows, MacOS and Linux), available in https://etcher.balena.io/. The download is available on this website, as shown in Figure 12 (eg: for Windows choose the first option). If the link is blocked, use https://etcher.fr.uptodown.com/windows/telecharger 
 
 |![Font](./pictures/figure12.png)|
 |:---------------------------------------------------------------------------------------------:|
@@ -117,7 +117,7 @@ Then click “flash”.
 
 The copying of the file can take a few minutes.
 
-After the copying is finished, insert the USB pendrive with the HERMES installer into the radio, as shown in Figure 15. Make sure the radio is turned OFF before inserting the USB pendrive.
+After the copying is finished, insert the USB pendrive with the HERMES installer into the radio, as shown in Figure 16. Make sure the radio is turned OFF before inserting the USB pendrive.
 
 |![Font](./pictures/figure16.jpg)|
 |:---------------------------------------------------------------------------------------------:|
@@ -159,7 +159,7 @@ After the copying is done (shown in Figure 20), reboot the radio (just press any
 
 The restart of the radio may take a very long time, and when the radio reboots it may show a multi-color screen for a while. If this is the case, just wait, making sure the radio remains powered and connected to the Internet with the RJ45 cable.
 
-After the radio restarts, you will be asked about the station name to use, as shown in Figure 20 and 21. Choose one of the station names below, by typing the full station name in the installed prompt. For example bangassouhub.aco-connexion.org or bakouma.aco-connexion.org
+After the radio restarts, you will be asked about the station name to use, as shown in Figure 21 and 22. Choose one of the station names below, by typing the full station name in the installed prompt. For example bangassouhub.aco-connexion.org or bakouma.aco-connexion.org
 
 The station "bangassouhub.aco-connexion.org" has the gateway station setup (this is why there is “hub” in the name). The gateway station should be deployed in a place with Internet connection in order to route information coming from remote stations that do not have internet.
 
