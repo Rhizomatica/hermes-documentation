@@ -79,7 +79,7 @@ A USB pendrive of at least 8 GB is needed. A computer is needed to prepare the U
 
 The installer should be downloaded from: https://aco-connexion.org/downloads/installer-image-v3.img.zip
 
-After the download is finished, the file should be "unzipped", as shown in as shown in Figures 9, 10 and 11. The extracted file should have the name: "installer-image.img".
+After the download is finished, the file should be "unzipped", as shown in Figures 9, 10 and 11. The extracted file should have the name: "installer-image.img".
 
 |![Font](./pictures/figure9.jpg)|
 |:---------------------------------------------------------------------------------------------:|
